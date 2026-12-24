@@ -1,54 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
   <title id="title">Manas Bhasker — StillnWater</title>
-  <desc id="desc">A dark purple developer profile banner with an avatar, magenta accents, and a short introduction.</desc>
+  <desc id="desc">Full Stack Developer and Creative Builder. JavaScript, TypeScript, Python. Design, build, iterate.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#21052f"/>
-      <stop offset=".55" stop-color="#14001f"/>
-      <stop offset="1" stop-color="#090817"/>
+      <stop stop-color="#140D21"/>
+      <stop offset=".64" stop-color="#10101B"/>
+      <stop offset="1" stop-color="#0B1820"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#a21caf"/>
-      <stop offset=".55" stop-color="#7c3aed"/>
-      <stop offset="1" stop-color="#22d3ee"/>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E879F9"/>
+      <stop offset=".52" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#67E8F9"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#f0abfc"/>
-      <stop offset="1" stop-color="#c084fc"/>
-    </linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#c084fc" stroke-opacity=".075" stroke-width="1"/>
-    </pattern>
-    <clipPath id="avatarClip"><circle cx="142" cy="145" r="62"/></clipPath>
+    <radialGradient id="glow">
+      <stop stop-color="#7636B0" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#7636B0" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="308" rx="22"/></clipPath>
   </defs>
-
-  <rect x="9" y="9" width="1182" height="282" rx="27" fill="url(#bg)" stroke="#762a91" stroke-width="1.5"/>
-  <rect x="10" y="10" width="1180" height="280" rx="26" fill="url(#grid)"/>
-  <path d="M20 235C180 145 260 285 430 195S720 90 880 165 1085 205 1180 110" fill="none" stroke="#a855f7" stroke-opacity=".17" stroke-width="2"/>
-  <circle cx="1060" cy="82" r="112" fill="none" stroke="#a855f7" stroke-opacity=".16" stroke-width="1.5"/>
-  <circle cx="1060" cy="82" r="78" fill="none" stroke="#22d3ee" stroke-opacity=".12" stroke-width="1.5"/>
-  <circle cx="1145" cy="220" r="5" fill="#e879f9"/>
-  <circle cx="1012" cy="38" r="3" fill="#67e8f9"/>
-  <circle cx="930" cy="250" r="3" fill="#c084fc"/>
-
-  <circle cx="142" cy="145" r="73" fill="#180b27" stroke="#c026d3" stroke-width="3"/>
-  <circle cx="142" cy="145" r="67" fill="none" stroke="#67e8f9" stroke-opacity=".6" stroke-width="1.5"/>
-  <circle cx="142" cy="145" r="62" fill="#241137"/>
-  <text x="142" y="157" fill="#f5d0fe" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="middle" letter-spacing="2">SW</text>
-  <image x="80" y="83" width="124" height="124" xlink:href="https://github.com/StillnWater.png?size=256" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
-
-  <text x="252" y="91" fill="#d8b4fe" font-family="Courier New,monospace" font-size="20" letter-spacing="4">@stillnwater</text>
-  <text x="248" y="151" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="49" font-weight="800" letter-spacing="1">MANAS BHASKER</text>
-  <rect x="251" y="170" width="64" height="3" rx="2" fill="url(#edge)"/>
-  <text x="251" y="205" fill="#e9d5ff" font-family="Arial,Helvetica,sans-serif" font-size="19">Full Stack Developer  <tspan fill="#c084fc">•</tspan>  Creative Builder</text>
-
-  <g font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">
-    <rect x="251" y="229" width="130" height="34" rx="17" fill="#251035" stroke="#8b3ca7"/>
-    <text x="316" y="251" fill="#f0abfc" text-anchor="middle">JavaScript</text>
-    <rect x="393" y="229" width="130" height="34" rx="17" fill="#251035" stroke="#8b3ca7"/>
-    <text x="458" y="251" fill="#f0abfc" text-anchor="middle">TypeScript</text>
-    <rect x="535" y="229" width="112" height="34" rx="17" fill="#251035" stroke="#8b3ca7"/>
-    <text x="591" y="251" fill="#f0abfc" text-anchor="middle">Python</text>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <ellipse cx="970" cy="155" rx="320" ry="245" fill="url(#glow)"/>
+    <g fill="none" stroke="url(#water)" stroke-width="1.6" opacity=".24">
+      <path d="M748 310C818 267 762 206 815 164S955 153 975 102 968 15 1050 -15"/>
+      <path d="M782 326C856 270 795 216 846 178S985 169 1005 117 997 31 1080 -5"/>
+      <path d="M816 338C889 285 830 230 881 191S1019 181 1038 131 1030 45 1114 7"/>
+      <path d="M850 350C923 300 864 245 915 206S1053 196 1072 145 1064 60 1148 21"/>
+      <path d="M884 362C957 315 898 260 949 221S1087 211 1106 160 1098 75 1182 35"/>
+      <path d="M918 374C991 330 932 275 983 236S1121 226 1140 175 1132 90 1216 49"/>
+      <path d="M952 386C1025 345 966 290 1017 251S1155 241 1174 190 1166 105 1250 63"/>
+    </g>
+    <rect x="48" y="50" width="25" height="4" rx="2" fill="url(#water)"/>
+    <text x="87" y="57" font-family="monospace" font-weight="700" font-size="19" letter-spacing="3" fill="#D8B4FE">STILLNWATER</text>
+    <text x="47" y="132" font-family="Arial,Helvetica,sans-serif" font-size="57" font-weight="700" letter-spacing="-1.6" fill="#F8FAFC">Manas Bhasker</text>
+    <text x="49" y="173" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#D5D3E4">Full Stack Developer <tspan fill="#C084FC">·</tspan> Creative Builder</text>
+    <g font-family="monospace" font-size="17" fill="#D8B4FE">
+      <text x="49" y="224">JavaScript</text><circle cx="165" cy="218" r="2.5" fill="#67E8F9"/>
+      <text x="181" y="224">TypeScript</text><circle cx="298" cy="218" r="2.5" fill="#67E8F9"/>
+      <text x="314" y="224">Python</text>
+    </g>
+    <path d="M49 251H636" stroke="#32263D"/>
+    <text x="49" y="279" font-family="monospace" font-size="14" letter-spacing="2.7" fill="#A7A2B9">DESIGN / BUILD / ITERATE</text>
+    <g transform="translate(993 148)" fill="none" stroke="url(#water)">
+      <circle r="82" fill="#10111D" fill-opacity=".92" stroke-width="1.5"/>
+      <circle r="68" stroke-width="1" stroke-dasharray="2 7" opacity=".75"/>
+      <path d="M-45 -22C-26 -40 -8 -40 9 -22S42 -6 49 -22M-49 0C-32 -18 -13 -18 4 0S34 18 49 0M-49 22C-32 4 -13 4 4 22S34 40 49 22" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="57" cy="-58" r="4" fill="#67E8F9" stroke="none"/>
+    </g>
   </g>
-  <text x="1150" y="273" fill="#8b5ca4" font-family="Courier New,monospace" font-size="11" text-anchor="end">STILLNWATER / PROFILE</text>
+  <rect x="1" y="1" width="1198" height="308" rx="22" fill="none" stroke="url(#water)" stroke-opacity=".55" stroke-width="1.5"/>
 </svg>

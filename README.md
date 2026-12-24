@@ -1,11 +1,7 @@
 <div align="center">
 
 <picture>
-  <img src="./assets/profile-hero.svg" width="100%" alt="Manas Bhasker — StillnWater developer profile banner" />
-</picture>
-
-<picture>
-  <img src="./assets/profile-wordmark-v2.svg" width="100%" alt="StillnWater custom terminal-style wordmark" />
+  <img src="./assets/profile-hero.svg" width="100%" alt="Manas Bhasker — StillnWater. Full Stack Developer and Creative Builder. JavaScript, TypeScript, Python. Design, build, iterate." />
 </picture>
 
 ---
