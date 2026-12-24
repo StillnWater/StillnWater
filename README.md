@@ -111,7 +111,7 @@ If an idea pops into my head, chances are I'll build it to near perfection.
 
 ## 🏆 GitHub Trophies
 
-[![Trophies](https://github-profile-trophies.vercel.app/?username=StillnWater&theme=tokyonight)](https://github.com/ryo-ma/github-profile-trophies)
+[![Trophies](./assets/github-trophies.svg)](https://github.com/ryo-ma/github-profile-trophy)
 
 
 
