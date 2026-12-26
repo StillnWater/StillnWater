@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-labelledby="title desc">
   <title id="title">Manas Bhasker's GitHub Stats</title>
-  <desc id="desc">Public GitHub data. Total Stars Earned: 0; Total Commits: 235; Total PRs: 51; Total Issues: 7; Repositories contributed to: 20</desc>
+  <desc id="desc">Public GitHub data. Total Stars Earned: 0; Total Commits: 244; Total PRs: 55; Total Issues: 7; Repositories contributed to: 20</desc>
   <rect width="467" height="195" rx="5" fill="#14001F"/>
   <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
     <text x="25" y="35" fill="#E879F9" font-size="18" font-weight="700">Manas Bhasker's GitHub Stats</text>
@@ -10,10 +10,10 @@
     <text x="442" y="67" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="stars">0</text>
     <path transform="translate(25 79)" d="M1 8h3.5m7 0H15 M8 4.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Z" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="50" y="92" fill="#E9A8FF" font-size="14" font-weight="600">Total Commits:</text>
-    <text x="442" y="92" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="commits">235</text>
+    <text x="442" y="92" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="commits">244</text>
     <path transform="translate(25 104)" d="M5 4v8m6-8v4q0 3-3 3M5 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm0 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM11 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="50" y="117" fill="#E9A8FF" font-size="14" font-weight="600">Total PRs:</text>
-    <text x="442" y="117" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="prs">51</text>
+    <text x="442" y="117" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="prs">55</text>
     <path transform="translate(25 129)" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 3.3v3.5m0 2.9v.3" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="50" y="142" fill="#E9A8FF" font-size="14" font-weight="600">Total Issues:</text>
     <text x="442" y="142" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="issues">7</text>
