@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-labelledby="title desc">
+  <title id="title">Manas Bhasker's GitHub Stats</title>
+  <desc id="desc">Public GitHub data. Total Stars Earned: 0; Total Commits: 233; Total PRs: 51; Total Issues: 7; Repositories contributed to: 20</desc>
+  <rect width="467" height="195" rx="5" fill="#14001F"/>
+  <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
+    <text x="25" y="35" fill="#E879F9" font-size="18" font-weight="700">Manas Bhasker's GitHub Stats</text>
+    <text x="442" y="34" fill="#E9A8FF" font-size="10" font-weight="600" text-anchor="end">PUBLIC</text>
+    <path transform="translate(25 54)" d="M8 1.5 10 5.5l4.5.6-3.2 3.2.8 4.5L8 11.7l-4.1 2.1.8-4.5L1.5 6.1 6 5.5 8 1.5Z" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="67" fill="#E9A8FF" font-size="14" font-weight="600">Total Stars Earned:</text>
+    <text x="442" y="67" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="stars">0</text>
+    <path transform="translate(25 79)" d="M1 8h3.5m7 0H15 M8 4.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Z" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="92" fill="#E9A8FF" font-size="14" font-weight="600">Total Commits:</text>
+    <text x="442" y="92" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="commits">233</text>
+    <path transform="translate(25 104)" d="M5 4v8m6-8v4q0 3-3 3M5 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm0 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM11 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="117" fill="#E9A8FF" font-size="14" font-weight="600">Total PRs:</text>
+    <text x="442" y="117" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="prs">51</text>
+    <path transform="translate(25 129)" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 3.3v3.5m0 2.9v.3" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="142" fill="#E9A8FF" font-size="14" font-weight="600">Total Issues:</text>
+    <text x="442" y="142" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="issues">7</text>
+    <path transform="translate(25 154)" d="M3 2h10v10H3ZM3 12a2 2 0 0 1 2-2h8M6 12v3l2-1 2 1v-3" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="167" fill="#E9A8FF" font-size="14" font-weight="600">Repositories contributed to:</text>
+    <text x="442" y="167" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="contribs">20</text>
+  </g>
+</svg>
