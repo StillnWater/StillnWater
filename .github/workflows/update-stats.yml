@@ -8,6 +8,7 @@ on:
     paths:
       - 'scripts/*github_stats.py'
       - 'scripts/overview.py'
+      - 'scripts/pixel_streak.py'
   workflow_dispatch:
 
 permissions:
@@ -38,12 +39,22 @@ jobs:
           set -euo pipefail
           python3 scripts/generate_github_stats.py "$PROFILE_LOGIN" assets/pixel-stats.svg
 
+      - name: Refresh pixel streak
+        run: |
+          set -euo pipefail
+          source="$(mktemp)"
+          trap 'rm -f "$source"' EXIT
+          if ! curl -fsSL --retry 2 --max-time 20 'https://github-readme-streak-stats-eight.vercel.app/?user=StillnWater' -o "$source" ||
+             ! python3 scripts/pixel_streak.py "$source" assets/pixel-streak.svg; then
+            echo "::warning::Streak unavailable; keeping previous card"
+          fi
+
       - name: Commit only changed statistics
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/pixel-stats.svg
+          git add assets/pixel-stats.svg assets/pixel-streak.svg
           if git diff --cached --quiet; then
             echo "Statistics unchanged."
             exit 0

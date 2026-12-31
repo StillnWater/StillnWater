@@ -21,7 +21,7 @@ My engineering foundations are **C++** and **object-oriented programming**.
 
 <img src="./assets/pixel-stats.svg" width="100%" alt="Public GitHub stats, pull request and issue breakdown, merge rate and 365-day activity" />
 
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=StillnWater&hide_border=true&background=130F2D&ring=FF83A6&fire=FFC36E&currStreakLabel=FF83A6&sideLabels=83DEFF&currStreakNum=FFF0CC&sideNums=FFF0CC&dates=D6C6FF" width="85%" alt="GitHub Contribution Streak" />
+<img src="./assets/pixel-streak.svg" width="85%" alt="GitHub Contribution Streak" />
 
 ## <img src="./assets/trophy.svg" width="100%" alt="Trophy room" />
 

@@ -64,6 +64,23 @@ class StatsTests(unittest.TestCase):
         self.assertEqual(svg, stats.render('A & <B>', data))
 
 
+class StreakCardTests(unittest.TestCase):
+    def test_pixel_card(self):
+        from pixel_streak import render_streak
+        fields = ['1,234', 'Total Contributions', 'Aug 26, 2025 - Present',
+                  '8', 'Current Streak', 'Dec 24 - Dec 31',
+                  '10', 'Longest Streak', 'Dec 22 - Dec 31']
+        source = ('<svg xmlns="http://www.w3.org/2000/svg">' +
+                  ''.join(f'<text>{v}</text>' for v in fields) + '</svg>').encode()
+        card = render_streak(source)
+        ET.fromstring(card)
+        self.assertNotIn('<text', card)
+        for field in fields:
+            self.assertIn(f'aria-label="{field}"', card)
+        for bad in (b'<svg/>', source.replace(b'1,234', b'Error')):
+            with self.assertRaises(ValueError):
+                render_streak(bad)
+
+
 if __name__ == "__main__":
     unittest.main()
-
