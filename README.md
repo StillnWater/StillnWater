@@ -88,26 +88,17 @@ If an idea pops into my head, chances are I'll build it to near perfection.
 
 ## 📊 GitHub Overview
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <h3>📊 Stats</h3>
-      <img
-        src="./assets/github-stats.svg"
-        width="100%"
-        alt="GitHub Statistics"
-      />
-    </td>
-    <td align="center" width="50%">
-      <h3>🔥 Streak</h3>
-      <img
+<img src="./assets/github-stats.svg" width="100%" alt="Public GitHub stats, pull request and issue breakdown, merge rate and 365-day activity" />
+
+<details>
+  <summary>More streak details</summary>
+
+  <img
         src="https://github-readme-streak-stats-eight.vercel.app/?user=StillnWater&hide_border=true&background=14001F&ring=C026D3&fire=E879F9&currStreakLabel=E879F9&sideLabels=E9A8FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A855F7"
         width="100%"
         alt="GitHub Contribution Streak"
       />
-    </td>
-  </tr>
-</table>
+</details>
 
 ## 🏆 GitHub Trophies
 

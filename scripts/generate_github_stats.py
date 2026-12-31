@@ -4,27 +4,20 @@ import json
 import re
 import subprocess
 from pathlib import Path
-from xml.sax.saxutils import escape
-from xml.etree import ElementTree as ET
+from overview import render
 
 QUERY = """query($login: String!) {
   user(login: $login) {
     name
+    contributionsCollection {
+      contributionCalendar { weeks { contributionDays { date contributionCount } } }
+    }
     repositoriesContributedTo(first: 1, includeUserRepositories: false,
       privacy: PUBLIC, contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]) {
       totalCount
     }
   }
 }"""
-
-ROWS = (
-    ("stars", "Total Stars Earned", "M8 1.5 10 5.5l4.5.6-3.2 3.2.8 4.5L8 11.7l-4.1 2.1.8-4.5L1.5 6.1 6 5.5 8 1.5Z"),
-    ("commits", "Total Commits", "M1 8h3.5m7 0H15 M8 4.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Z"),
-    ("prs", "Total PRs", "M5 4v8m6-8v4q0 3-3 3M5 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm0 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM11 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"),
-    ("issues", "Total Issues", "M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 3.3v3.5m0 2.9v.3"),
-    ("contribs", "Repositories contributed to", "M3 2h10v10H3ZM3 12a2 2 0 0 1 2-2h8M6 12v3l2-1 2 1v-3"),
-)
-
 
 def api(endpoint, *args):
     """Use gh's existing auth; never read, show, or save its token."""
@@ -57,39 +50,22 @@ def collect(login):
     pages = api(f"users/{login}/repos?per_page=100&type=owner", "--paginate", "--slurp")
     stars = sum(nonnegative(repo["stargazers_count"]) for page in pages for repo in page
                 if repo.get("private") is False)
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
+    calendar = {day["date"]: nonnegative(day["contributionCount"])
+                for week in weeks for day in week["contributionDays"]}
     return user.get("name") or login, {
         "stars": stars,
+        "days": [calendar[d] for d in sorted(calendar)[-365:]],
+        "repos": sum(repo.get("private") is False for page in pages for repo in page),
+        "merged": search_count("search/issues", f"is:pr author:{login} is:public is:merged"),
+        "open_prs": search_count("search/issues", f"is:pr author:{login} is:public is:open"),
+        "open_issues": search_count("search/issues", f"is:issue author:{login} is:public is:open"),
+        "reviews": search_count("search/issues", f"is:pr reviewed-by:{login} is:public"),
         "commits": search_count("search/commits", f"author:{login} is:public"),
         "prs": search_count("search/issues", f"is:pr author:{login} is:public"),
         "issues": search_count("search/issues", f"is:issue author:{login} is:public"),
         "contribs": nonnegative(user["repositoriesContributedTo"]["totalCount"]),
     }
-
-
-def render(name, stats):
-    title = escape(f"{name}'s GitHub Stats")
-    description = escape("Public GitHub data. " + "; ".join(
-        f"{label}: {nonnegative(stats[key]):,}" for key, label, _ in ROWS))
-    lines = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-labelledby="title desc">',
-        f'  <title id="title">{title}</title>',
-        f'  <desc id="desc">{description}</desc>',
-        '  <rect width="467" height="195" rx="5" fill="#14001F"/>',
-        '  <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">',
-        f'    <text x="25" y="35" fill="#E879F9" font-size="18" font-weight="700">{title}</text>',
-        '    <text x="442" y="34" fill="#E9A8FF" font-size="10" font-weight="600" text-anchor="end">PUBLIC</text>',
-    ]
-    for index, (key, label, icon) in enumerate(ROWS):
-        y = 67 + 25 * index
-        lines.extend([
-            f'    <path transform="translate(25 {y - 13})" d="{icon}" fill="none" stroke="#D946EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>',
-            f'    <text x="50" y="{y}" fill="#E9A8FF" font-size="14" font-weight="600">{escape(label)}:</text>',
-            f'    <text x="442" y="{y}" fill="#E9A8FF" font-size="14" font-weight="600" text-anchor="end" data-testid="{key}">{stats[key]:,}</text>',
-        ])
-    lines.extend(["  </g>", "</svg>", ""])
-    svg = "\n".join(lines)
-    ET.fromstring(svg)
-    return svg
 
 
 def main():
@@ -108,3 +84,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
