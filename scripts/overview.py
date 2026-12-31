@@ -15,6 +15,45 @@ def streaks(days):
     return max(best, run), run
 
 
+# Seven rows per glyph, five bits per row. Paths work without external fonts.
+GLYPHS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", """
+0e11111f111111 1e11111e11111e 0f10101010100f 1e11111111111e 1f10101e10101f
+1f10101e101010 0f10101711110f 1111111f111111 1f04040404041f 0702020212120c
+11121418141211 1010101010101f 111b1515111111 11191513111111 0e11111111110e
+1e11111e101010 0e11111115120d 1e11111e141211 0f10100e01011e 1f040404040404
+1111111111110e 11111111110a04 1111111515150a 11110a040a1111 11110a04040404
+1f01020408101f 
+0e1b1b1b1b1b0e 040c1c0404041f 1e03030e18181f 1e03030e03031e 060e16161f0606
+1f18181e03031e 0e18181e1b1b0e 1f0303060c0c0c 0e1b1b0e1b1b0e 0e1b1b0f03030e
+""".split()))
+GLYPHS.update({"%": "19190204081313", ".": "00000000000606", ",": "00000000060604",
+               "·": "00000606000000", "/": "01010204081010", "&": "0c12140c15120d",
+               "—": "0000001f000000", "-": "0000000e000000", "¹": "040c040e000000"})
+
+
+def pixel_label(x, y, value, size, color, anchor, key):
+    text = str(value).upper()
+    cursor, parts = 0, []
+    for char in text:
+        if char == ' ':
+            cursor += 3
+            continue
+        rows = bytes.fromhex(GLYPHS[char])
+        for row, bits in enumerate(rows):
+            for col in range(5):
+                if bits & (16 >> col):
+                    parts.append(f'M{cursor+col} {row}h1v1h-1Z')
+        cursor += 6
+    width = max(cursor-1, 1)
+    height = {32: 28, 23: 18, 18: 15, 16: 14, 14: 11, 13: 10, 12: 10, 10: 8}[size]
+    limit = {32: 187, 23: 68, 18: 137, 13: 300 if anchor == 'end' else 191}.get(size, 500)
+    scale = min(height/7, limit/width)
+    left = x - width * scale * {'start': 0, 'middle': .5, 'end': 1}[anchor]
+    attr = f' data-testid="{key}"' if key else ''
+    return (f'<path fill="{color}" transform="translate({left:.2f} {y-height}) scale({scale:.4f} {height/7:.4f})"'
+            f' aria-label="{escape(str(value))}"{attr} d="{"".join(parts)}"/>')
+
+
 def render(name, stats):
     s = stats
     days = s['days']
@@ -40,9 +79,7 @@ def render(name, stats):
         add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="0" fill="{fill}" stroke="{stroke}"/>')
 
     def label(x, y, value, size=12, color=muted, anchor='start', key=''):
-        family = "DejaVu Sans Mono, monospace" if size >= 16 else "Liberation Sans, sans-serif"
-        attr = f' data-testid="{key}"' if key else ''
-        add(f'<text x="{x}" y="{y}" font-size="{size}" font-family="{family}" fill="{color}" font-weight="600" text-anchor="{anchor}"{attr}>{escape(str(value))}</text>')
+        add(pixel_label(x, y, value, size, color, anchor, key))
 
     rect(1, 1, 958, 354, '#130f2d', 16, line)
     add('<path fill="#ff83a6" d="M20 24h3v-3h6v3h3v-3h6v3h3v6h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z"/>')

@@ -15,11 +15,11 @@ My engineering foundations are **C++** and **object-oriented programming**.
 
 ## <img src="./assets/stack.svg" width="100%" alt="Inventory — tech stack" />
 
-<img src="./assets/inventory.svg" width="100%" alt="Frontend: HTML, CSS, JavaScript. Backend: Node.js, Python, Flask. Data: NumPy, pandas, Matplotlib. Hosting: Netlify, Vercel. Tools: Git, GitHub, Linux, Figma, VS Code." />
+<img src="./assets/pixel-inventory.svg" width="100%" alt="Frontend: HTML, CSS, JavaScript. Backend: Node.js, Python, Flask. Data: NumPy, pandas, Matplotlib. Hosting: Netlify, Vercel. Tools: Git, GitHub, Linux, Figma, VS Code." />
 
 ## <img src="./assets/stats.svg" width="100%" alt="Player stats — GitHub overview" />
 
-<img src="./assets/github-stats.svg" width="100%" alt="Public GitHub stats, pull request and issue breakdown, merge rate and 365-day activity" />
+<img src="./assets/pixel-stats.svg" width="100%" alt="Public GitHub stats, pull request and issue breakdown, merge rate and 365-day activity" />
 
 <img src="https://github-readme-streak-stats-eight.vercel.app/?user=StillnWater&hide_border=true&background=130F2D&ring=FF83A6&fire=FFC36E&currStreakLabel=FF83A6&sideLabels=83DEFF&currStreakNum=FFF0CC&sideNums=FFF0CC&dates=D6C6FF" width="85%" alt="GitHub Contribution Streak" />
 

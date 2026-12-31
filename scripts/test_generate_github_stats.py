@@ -56,8 +56,9 @@ class StatsTests(unittest.TestCase):
         root = ET.fromstring(svg)
         ns = {"svg": "http://www.w3.org/2000/svg"}
         self.assertEqual(root.find("svg:title", ns).text, "A & <B>'s GitHub Stats")
-        self.assertEqual(root.find(".//svg:text[@data-testid='prs']", ns).text, "51")
+        self.assertEqual(root.find(".//svg:path[@data-testid='prs']", ns).get("aria-label"), "51")
         self.assertEqual(root.attrib["viewBox"], "0 0 960 356")
+        self.assertNotIn("<text", svg)
         self.assertNotIn("<script", svg)
         self.assertNotIn("href=", svg)
         self.assertEqual(svg, stats.render('A & <B>', data))
