@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/rpg/hero.jpg" width="100%" alt="Manas Bhasker · @StillnWater · Full Stack Developer — pixel campsite at sunset" />
+<img src="./assets/rpg/hero.svg" width="100%" alt="Manas Bhasker · @StillnWater · Full Stack Developer — pixel campsite at sunset" />
 
 ## <img src="./assets/about.svg" width="100%" alt="Player profile" />
 

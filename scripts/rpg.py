@@ -44,7 +44,15 @@ def profile(s):
     for j, (key, label) in enumerate([('commits','COMMITS'), ('prs','PULL REQUESTS'), ('repos','REPOS'), ('contribs','OTHER REPOS')]):
         x = 130+233*j
         out += [box(x-109, 212, 218, 62), caption(x, 239, str(s[key]), 16, BLUE), caption(x, 261, label, 12)]
-    return panel('Player profile. One level per ten public merges, starting at level one.', 292, out)
+    badges = [(s['commits'] >= 100, '100 COMMITS'), (s['prs'] >= 100, '100 PRS'),
+              (n >= 50, '50 MERGES'), (s['contribs'] >= 10, '10 OTHER REPOS')]
+    for index, (earned, text) in enumerate(badges):
+        x = 42 + 233*index
+        color = GOLD if earned else '#807299'
+        out += [f'<path transform="translate({x} 300)" fill="{color}" d="M8 0h18v5h6v18h-6v5h-5v7h-8v-7H8v-5H2V5h6z"/>',
+                f'<path transform="translate({x} 300)" d="M9 14l6 6L26 8" fill="none" stroke="#251c4b" stroke-width="4"/>' if earned else '',
+                caption(x+44,323,text,14,color,'start')]
+    return panel('Player profile. One level per ten public merges, starting at level one.', 354, out)
 
 
 def update(s, login, api):

@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: github-profile-stats
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
