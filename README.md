@@ -25,9 +25,7 @@
 <img src="./assets/rpg/ai.jpg" width="48%" alt="PersonalAI — local AI assistant" />
 <a href="https://github.com/StillnWater/invoiceflow"><img src="./assets/rpg/invoice.jpg" width="48%" alt="InvoiceFlow — invoice management" /></a>
 
-<img src="./assets/building.svg" width="100%" alt="Currently building" />
-
-**PersonalAI** · Local-first assistant dashboard
+<img src="./assets/rpg/workshop.jpg" width="100%" alt="Currently building PersonalAI — Local-first assistant dashboard" />
 
 ## <img src="./assets/stats.svg" width="100%" alt="Player stats — GitHub overview" />
 
