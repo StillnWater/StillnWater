@@ -74,6 +74,8 @@ def main():
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     name, stats = collect(args.login)
+    from rpg import update
+    update(stats)
     svg = render(name, stats)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     tmp = args.output.with_suffix(".svg.tmp")

@@ -26,6 +26,7 @@ GLYPHS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", """
 0e1b1b1b1b1b0e 040c1c0404041f 1e03030e18181f 1e03030e03031e 060e16161f0606
 1f18181e03031e 0e18181e1b1b0e 1f0303060c0c0c 0e1b1b0e1b1b0e 0e1b1b0f03030e
 """.split()))
+GLYPHS["+"] = "0004041f040400"
 GLYPHS.update({"%": "19190204081313", ".": "00000000000606", ",": "00000000060604",
                "·": "00000606000000", "/": "01010204081010", "&": "0c12140c15120d",
                "—": "0000001f000000", "-": "0000000e000000", "¹": "040c040e000000"})
@@ -46,7 +47,7 @@ def pixel_label(x, y, value, size, color, anchor, key):
         cursor += 6
     width = max(cursor-1, 1)
     height = {32: 28, 23: 18, 18: 15, 16: 14, 14: 11, 13: 10, 12: 10, 10: 8}[size]
-    limit = {32: 187, 23: 68, 18: 137, 13: 300 if anchor == 'end' else 191}.get(size, 500)
+    limit = {32: 187, 23: 68 if x == 549 else 440, 18: 137, 13: 300 if anchor == 'end' else 191}.get(size, 500)
     scale = min(height/7, limit/width)
     left = x - width * scale * {'start': 0, 'middle': .5, 'end': 1}[anchor]
     attr = f' data-testid="{key}"' if key else ''
@@ -139,3 +140,4 @@ def render(name, stats):
     svg = '\n'.join(out) + '\n'
     ET.fromstring(svg)
     return svg
+
