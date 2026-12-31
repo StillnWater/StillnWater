@@ -10,7 +10,7 @@
 
 ## <img src="./assets/connect.svg" width="100%" alt="Connect with me" />
 
-<a href="https://www.linkedin.com/in/manas-bhasker-6a6b28395"><img src="./assets/rpg/linkedin.jpg" width="39%" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/manas-bhasker/"><img src="./assets/rpg/linkedin.jpg" width="39%" alt="LinkedIn" /></a>
 &nbsp;&nbsp;
 <a href="mailto:bhaskermanas73@gmail.com"><img src="./assets/rpg/gmail.jpg" width="39%" alt="Email Manas via Gmail" /></a>
 
