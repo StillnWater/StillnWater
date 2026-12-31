@@ -88,9 +88,15 @@ def main():
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     result, count = patch(args.input.read_text(encoding="utf-8"))
+    palette = {"#e1e4e8":"#685597","#1a1b27":"#251c4b","#bf91f3":"#fff0cc","#70a5fd":"#ff83a6","#38bdae":"#83deff","#6272a4":"#a091ef","#5c75c3":"#ffc36e"}
+    for old, new in palette.items():
+        result = result.replace(old, new)
+    result = result.replace('rx="4.5"', 'rx="0"')
+    validate(result)
     args.output.write_text(result, encoding="utf-8")
-    print(f"Converted {count} rank glyphs; preserved all other SVG markup.")
+    print(f"Converted {count} rank glyphs; applied the pixel palette.")
 
 
 if __name__ == "__main__":
     main()
+

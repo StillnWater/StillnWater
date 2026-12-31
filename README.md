@@ -1,128 +1,40 @@
 <div align="center">
 
-<picture>
-  <img src="./assets/profile-hero.svg" width="100%" alt="Manas Bhasker — StillnWater. Full Stack Developer and Creative Builder. JavaScript, TypeScript, Python. Design, build, iterate." />
-</picture>
+<img src="./assets/pixel-camp.png" width="100%" alt="Manas Bhasker · @StillnWater · Full Stack Developer — pixel campsite at sunset" />
 
----
+## <img src="./assets/about.svg" width="100%" alt="Player profile" />
 
-### ⚡ About Me
+Hi, I'm **Manas Bhasker**, a **full-stack software developer** based in **Delhi, India**.
 
-Hi, I'm **Manas Bhasker**, a **Full Stack Software Developer** based in **Delhi, India**.
+I build and design whatever I can imagine. If an idea pops into my head, chances are I'll build it to near perfection.
 
-I build and design whatever I can imagine.
+I use **Canva** and **Figma** for prototyping, branding and visual storytelling.  
+My engineering foundations are **C++** and **object-oriented programming**.
 
-If an idea pops into my head, chances are I'll build it to near perfection.
+[**▶ Connect with me on LinkedIn**](https://www.linkedin.com/in/manas-bhasker-6a6b28395)
 
+## <img src="./assets/stack.svg" width="100%" alt="Inventory — tech stack" />
 
-* 🎨 **Creative Design:** Skilled in **Canva** and **Figma** for UI prototyping, branding, and visual storytelling.
-* ⚙️ **Core Engineering:** Strong foundation in **C++**, **OOP**.
+<img src="./assets/inventory.svg" width="100%" alt="Frontend: HTML, CSS, JavaScript. Backend: Node.js, Python, Flask. Data: NumPy, pandas, Matplotlib. Hosting: Netlify, Vercel. Tools: Git, GitHub, Linux, Figma, VS Code." />
 
-
----
-## 🔗 Connect With Me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/manas-bhasker-6a6b28395" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-  </a>
-  </a>
-</div>
-
----
-
-
-### 🧰 Tech Stack
-
-
-#### 🎨 Frontend
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript" />
-  <img width="12" />
-</div>
-
-#### ⚙️ Backend
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/flask/white" height="40" alt="flask" />
-</div>
-
-
-#### 🤖 AI / Data Science
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas" />
-  <img width="12" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="40" alt="matplotlib" />
-  <img width="12" />
-</div>
-
-#### ☁️ Hosting & Cloud
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" height="40" alt="netlify" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/vercel/white" height="40" alt="vercel" />
-</div>
-
-#### 🛠️ Tools & Platforms
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/github/white" height="40" alt="github" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode" />
-</div>
-
-## 📊 GitHub Overview
+## <img src="./assets/stats.svg" width="100%" alt="Player stats — GitHub overview" />
 
 <img src="./assets/github-stats.svg" width="100%" alt="Public GitHub stats, pull request and issue breakdown, merge rate and 365-day activity" />
 
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=StillnWater&hide_border=true&background=14001F&ring=C026D3&fire=E879F9&currStreakLabel=E879F9&sideLabels=E9A8FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A855F7" width="100%" alt="GitHub Contribution Streak" />
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=StillnWater&hide_border=true&background=130F2D&ring=FF83A6&fire=FFC36E&currStreakLabel=FF83A6&sideLabels=83DEFF&currStreakNum=FFF0CC&sideNums=FFF0CC&dates=D6C6FF" width="100%" alt="GitHub Contribution Streak" />
 
-## 🏆 GitHub Trophies
+## <img src="./assets/trophy.svg" width="100%" alt="Trophy room" />
 
-[![Trophies](./assets/github-trophies.svg)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub trophies](./assets/github-trophies.svg)](https://github.com/ryo-ma/github-profile-trophy)
 
+## <img src="./assets/activity.svg" width="100%" alt="Activity map" />
 
+<img src="https://ghchart.rshah.org/9650dd/StillnWater" width="100%" alt="GitHub contribution activity" />
 
+## <img src="./assets/city.svg" width="100%" alt="Contribution city" />
 
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="Isometric GitHub contributions at night" />
 
+<img src="./assets/camp.svg" width="100%" alt="Thanks for visiting" />
 
-## ✨ Contribution Activity
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center" bgcolor="#0D1117">
-      <img
-        src="https://ghchart.rshah.org/C026D3/StillnWater"
-        width="100%"
-        alt="GitHub Contribution Activity"
-      />
-    </td>
-  </tr>
-</table>
-
-## 🧊 Isometric Contributions
-
-<p align="center">
-  <img
-    src="./profile-3d-contrib/profile-night-view.svg"
-    width="100%"
-    alt="3D Isometric GitHub Contributions - Night View"
-  />
-</p>
-
----
+</div>

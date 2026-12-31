@@ -1,64 +1,122 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" aria-labelledby="title desc">
 <title id="title">Manas Bhasker's GitHub Stats</title>
 <desc id="desc">Public activity. 105 pull requests, 91 merged. Streaks, peak and average use the last 365 calendar days.</desc>
-<defs><linearGradient id="ring" x2="1" y2="1"><stop stop-color="#00deff"/><stop offset="1" stop-color="#ce39ff"/></linearGradient></defs>
+<defs><linearGradient id="ring" x2="1" y2="1"><stop stop-color="#ffc36e"/><stop offset="1" stop-color="#ff83a6"/></linearGradient></defs>
 <g font-family="Segoe UI, Liberation Sans, sans-serif">
-<rect x="1" y="1" width="958" height="354" rx="16" fill="#0a101a" stroke="#263446"/>
-<circle cx="29" cy="29" r="5" fill="#13dcec"/>
-<text x="44" y="34" font-size="16" fill="#f3f7ff" font-weight="600" text-anchor="start">OVERVIEW  /  GITHUB</text>
-<rect x="741" y="16" width="194" height="26" rx="13" fill="#0b2527" stroke="#14504b"/>
-<text x="838" y="33" font-size="12" fill="#19dba7" font-weight="600" text-anchor="middle">PUBLIC REPOSITORIES</text>
-<rect x="24" y="54" width="912" height="1" rx="0" fill="#263446" stroke="none"/>
-<rect x="24" y="69" width="219" height="112" rx="12" fill="#111a28" stroke="#263446"/>
-<rect x="34" y="69" width="199" height="3" rx="1.5" fill="#13dcec" stroke="none"/>
-<text x="39" y="96" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">COMMITS</text>
-<path d="M0 8h4m8 0h4M4 8a4 4 0 1 0 8 0 4 4 0 1 0-8 0" transform="translate(210 83)" stroke="#13dcec" stroke-width="1.7" fill="none" stroke-linecap="round"/>
-<text x="39" y="135" font-size="32" fill="#f3f7ff" font-weight="600" text-anchor="start" data-testid="commits">294</text>
-<text x="39" y="161" font-size="13" fill="#c4d1e3" font-weight="600" text-anchor="start">Public commit search</text>
-<rect x="255" y="69" width="219" height="112" rx="12" fill="#111a28" stroke="#263446"/>
-<rect x="265" y="69" width="199" height="3" rx="1.5" fill="#d554ff" stroke="none"/>
-<text x="270" y="96" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">PULL REQUESTS</text>
-<path d="M3 2v12M8 4h3q3 0 3 3v7M11 1 8 4l3 3" transform="translate(441 83)" stroke="#d554ff" stroke-width="1.7" fill="none" stroke-linecap="round"/>
-<text x="270" y="135" font-size="32" fill="#f3f7ff" font-weight="600" text-anchor="start" data-testid="prs">105</text>
-<text x="270" y="161" font-size="13" fill="#c4d1e3" font-weight="600" text-anchor="start">91 merged  ·  87% merge rate</text>
-<rect x="486" y="69" width="219" height="112" rx="12" fill="#111a28" stroke="#263446"/>
-<rect x="496" y="69" width="199" height="3" rx="1.5" fill="#19dba7" stroke="none"/>
-<text x="501" y="96" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">REVIEWS &amp; ISSUES</text>
-<path d="M1 8a7 7 0 1 0 14 0 7 7 0 1 0-14 0M7 8h2" transform="translate(672 83)" stroke="#19dba7" stroke-width="1.7" fill="none" stroke-linecap="round"/>
-<text x="501" y="135" font-size="32" fill="#f3f7ff" font-weight="600" text-anchor="start" data-testid="combined">15</text>
-<text x="501" y="161" font-size="13" fill="#c4d1e3" font-weight="600" text-anchor="start">0 PRs reviewed  ·  15 issues</text>
-<rect x="717" y="69" width="219" height="112" rx="12" fill="#111a28" stroke="#263446"/>
-<rect x="727" y="69" width="199" height="3" rx="1.5" fill="#ffba43" stroke="none"/>
-<text x="732" y="96" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">OWNED REPOS</text>
-<path d="M2 13V2h12v12H3a2 2 0 0 1 0-4h11" transform="translate(903 83)" stroke="#ffba43" stroke-width="1.7" fill="none" stroke-linecap="round"/>
-<text x="732" y="135" font-size="32" fill="#f3f7ff" font-weight="600" text-anchor="start" data-testid="repos">48</text>
-<text x="732" y="161" font-size="13" fill="#c4d1e3" font-weight="600" text-anchor="start">0 stars  ·  25 other repos¹</text>
-<rect x="24" y="195" width="450" height="128" rx="12" fill="#111a28" stroke="#263446"/>
-<rect x="486" y="195" width="450" height="128" rx="12" fill="#111a28" stroke="#263446"/>
-<text x="42" y="224" font-size="14" fill="#f3f7ff" font-weight="600" text-anchor="start">Pull requests</text>
-<text x="455" y="224" font-size="13" fill="#a6b8ce" font-weight="600" text-anchor="end">91 merged  ·  11 open  ·  3 closed</text>
-<rect x="42" y="236" width="413" height="9" rx="4" fill="#263446" stroke="none"/>
-<rect x="42" y="236" width="357.93333333333334" height="9" rx="3" fill="#d554ff" stroke="none"/>
-<rect x="399.93333333333334" y="236" width="43.266666666666666" height="9" rx="3" fill="#13dcec" stroke="none"/>
-<rect x="443.2" y="236" width="11.8" height="9" rx="3" fill="#a6b8ce" stroke="none"/>
-<text x="42" y="281" font-size="14" fill="#f3f7ff" font-weight="600" text-anchor="start">Issues</text>
-<text x="455" y="281" font-size="13" fill="#a6b8ce" font-weight="600" text-anchor="end">9 closed  ·  6 open</text>
-<rect x="42" y="293" width="413" height="9" rx="4" fill="#263446" stroke="none"/>
-<rect x="42" y="293" width="247.8" height="9" rx="3" fill="#19dba7" stroke="none"/>
-<rect x="289.8" y="293" width="165.2" height="9" rx="3" fill="#13dcec" stroke="none"/>
-<circle cx="549" cy="259" r="43" fill="none" stroke="#263446" stroke-width="8"/>
+<rect x="1" y="1" width="958" height="354" rx="0" fill="#130f2d" stroke="#685597"/>
+<path fill="#ff83a6" d="M20 24h3v-3h6v3h3v-3h6v3h3v6h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z"/>
+<text x="52" y="34" font-size="16" font-family="DejaVu Sans Mono, monospace" fill="#fff0cc" font-weight="600" text-anchor="start">GITHUB  /  OVERVIEW</text>
+<rect x="741" y="16" width="194" height="26" rx="0" fill="#251c4b" stroke="#74e8bd"/>
+<text x="838" y="33" font-size="12" font-family="Liberation Sans, sans-serif" fill="#74e8bd" font-weight="600" text-anchor="middle">PUBLIC REPOSITORIES</text>
+<rect x="24" y="54" width="912" height="1" rx="0" fill="#685597" stroke="none"/>
+<rect x="24" y="69" width="219" height="112" rx="0" fill="#251c4b" stroke="#685597"/>
+<rect x="34" y="69" width="199" height="3" rx="0" fill="#83deff" stroke="none"/>
+<text x="39" y="96" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">COMMITS</text>
+<path d="M0 8h4m8 0h4M4 8a4 4 0 1 0 8 0 4 4 0 1 0-8 0" transform="translate(210 83)" stroke="#83deff" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+<text x="39" y="135" font-size="32" font-family="DejaVu Sans Mono, monospace" fill="#fff0cc" font-weight="600" text-anchor="start" data-testid="commits">294</text>
+<text x="39" y="161" font-size="13" font-family="Liberation Sans, sans-serif" fill="#dfdcff" font-weight="600" text-anchor="start">Public commit search</text>
+<rect x="255" y="69" width="219" height="112" rx="0" fill="#251c4b" stroke="#685597"/>
+<rect x="265" y="69" width="199" height="3" rx="0" fill="#ff83a6" stroke="none"/>
+<text x="270" y="96" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">PULL REQUESTS</text>
+<path d="M3 2v12M8 4h3q3 0 3 3v7M11 1 8 4l3 3" transform="translate(441 83)" stroke="#ff83a6" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+<text x="270" y="135" font-size="32" font-family="DejaVu Sans Mono, monospace" fill="#fff0cc" font-weight="600" text-anchor="start" data-testid="prs">105</text>
+<text x="270" y="161" font-size="13" font-family="Liberation Sans, sans-serif" fill="#dfdcff" font-weight="600" text-anchor="start">91 merged  ·  87% merge rate</text>
+<rect x="486" y="69" width="219" height="112" rx="0" fill="#251c4b" stroke="#685597"/>
+<rect x="496" y="69" width="199" height="3" rx="0" fill="#74e8bd" stroke="none"/>
+<text x="501" y="96" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">REVIEWS &amp; ISSUES</text>
+<path d="M1 8a7 7 0 1 0 14 0 7 7 0 1 0-14 0M7 8h2" transform="translate(672 83)" stroke="#74e8bd" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+<text x="501" y="135" font-size="32" font-family="DejaVu Sans Mono, monospace" fill="#fff0cc" font-weight="600" text-anchor="start" data-testid="combined">15</text>
+<text x="501" y="161" font-size="13" font-family="Liberation Sans, sans-serif" fill="#dfdcff" font-weight="600" text-anchor="start">0 PRs reviewed  ·  15 issues</text>
+<rect x="717" y="69" width="219" height="112" rx="0" fill="#251c4b" stroke="#685597"/>
+<rect x="727" y="69" width="199" height="3" rx="0" fill="#ffc36e" stroke="none"/>
+<text x="732" y="96" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">OWNED REPOS</text>
+<path d="M2 13V2h12v12H3a2 2 0 0 1 0-4h11" transform="translate(903 83)" stroke="#ffc36e" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+<text x="732" y="135" font-size="32" font-family="DejaVu Sans Mono, monospace" fill="#fff0cc" font-weight="600" text-anchor="start" data-testid="repos">48</text>
+<text x="732" y="161" font-size="13" font-family="Liberation Sans, sans-serif" fill="#dfdcff" font-weight="600" text-anchor="start">0 stars  ·  25 other repos¹</text>
+<rect x="24" y="195" width="450" height="128" rx="0" fill="#251c4b" stroke="#685597"/>
+<rect x="486" y="195" width="450" height="128" rx="0" fill="#251c4b" stroke="#685597"/>
+<text x="42" y="224" font-size="14" font-family="Liberation Sans, sans-serif" fill="#fff0cc" font-weight="600" text-anchor="start">Pull requests</text>
+<text x="455" y="224" font-size="13" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="end">91 merged  ·  11 open  ·  3 closed</text>
+<rect x="42" y="236" width="413" height="9" rx="0" fill="#685597" stroke="none"/>
+<rect x="42" y="236" width="357.93333333333334" height="9" rx="0" fill="#ff83a6" stroke="none"/>
+<rect x="399.93333333333334" y="236" width="43.266666666666666" height="9" rx="0" fill="#83deff" stroke="none"/>
+<rect x="443.2" y="236" width="11.8" height="9" rx="0" fill="#d6c6ff" stroke="none"/>
+<rect x="56" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="70" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="84" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="98" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="112" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="126" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="140" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="154" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="168" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="182" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="196" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="210" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="224" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="238" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="252" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="266" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="280" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="294" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="308" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="322" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="336" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="350" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="364" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="378" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="392" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="406" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="420" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="434" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="448" y="236" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<text x="42" y="281" font-size="14" font-family="Liberation Sans, sans-serif" fill="#fff0cc" font-weight="600" text-anchor="start">Issues</text>
+<text x="455" y="281" font-size="13" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="end">9 closed  ·  6 open</text>
+<rect x="42" y="293" width="413" height="9" rx="0" fill="#685597" stroke="none"/>
+<rect x="42" y="293" width="247.8" height="9" rx="0" fill="#74e8bd" stroke="none"/>
+<rect x="289.8" y="293" width="165.2" height="9" rx="0" fill="#83deff" stroke="none"/>
+<rect x="56" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="70" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="84" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="98" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="112" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="126" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="140" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="154" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="168" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="182" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="196" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="210" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="224" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="238" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="252" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="266" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="280" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="294" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="308" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="322" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="336" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="350" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="364" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="378" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="392" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="406" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="420" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="434" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<rect x="448" y="293" width="2" height="9" rx="0" fill="#251c4b" stroke="none"/>
+<circle cx="549" cy="259" r="43" fill="none" stroke="#685597" stroke-width="8"/>
 <circle cx="549" cy="259" r="43" fill="none" stroke="url(#ring)" stroke-width="8" stroke-dasharray="234.153 271" transform="rotate(-90 549 259)"/>
-<text x="549" y="261" font-size="23" fill="#f3f7ff" font-weight="600" text-anchor="middle">87%</text>
-<text x="549" y="279" font-size="10" fill="#a6b8ce" font-weight="600" text-anchor="middle">MERGED</text>
-<rect x="610" y="211" width="1" height="96" rx="0" fill="#263446" stroke="none"/>
-<text x="630" y="221" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">LONGEST STREAK</text>
-<text x="630" y="244" font-size="18" fill="#13dcec" font-weight="600" text-anchor="start">8 days</text>
-<text x="784" y="221" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">CURRENT STREAK</text>
-<text x="784" y="244" font-size="18" fill="#19dba7" font-weight="600" text-anchor="start">8 days</text>
-<text x="630" y="276" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">PEAK DAY</text>
-<text x="630" y="299" font-size="18" fill="#d554ff" font-weight="600" text-anchor="start">67</text>
-<text x="784" y="276" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">DAILY AVERAGE</text>
-<text x="784" y="299" font-size="18" fill="#ffba43" font-weight="600" text-anchor="start">1.47 / day</text>
-<text x="25" y="343" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="start">¹ Other repositories contributed to</text>
-<text x="935" y="343" font-size="12" fill="#a6b8ce" font-weight="600" text-anchor="end">Streaks, peak and average use GitHub contributions over 365 days</text>
+<text x="549" y="261" font-size="23" font-family="DejaVu Sans Mono, monospace" fill="#fff0cc" font-weight="600" text-anchor="middle">87%</text>
+<text x="549" y="279" font-size="10" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="middle">MERGED</text>
+<rect x="610" y="211" width="1" height="96" rx="0" fill="#685597" stroke="none"/>
+<text x="630" y="221" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">LONGEST STREAK</text>
+<text x="630" y="244" font-size="18" font-family="DejaVu Sans Mono, monospace" fill="#83deff" font-weight="600" text-anchor="start">8 days</text>
+<text x="784" y="221" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">CURRENT STREAK</text>
+<text x="784" y="244" font-size="18" font-family="DejaVu Sans Mono, monospace" fill="#74e8bd" font-weight="600" text-anchor="start">8 days</text>
+<text x="630" y="276" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">PEAK DAY</text>
+<text x="630" y="299" font-size="18" font-family="DejaVu Sans Mono, monospace" fill="#ff83a6" font-weight="600" text-anchor="start">67</text>
+<text x="784" y="276" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">DAILY AVERAGE</text>
+<text x="784" y="299" font-size="18" font-family="DejaVu Sans Mono, monospace" fill="#ffc36e" font-weight="600" text-anchor="start">1.47 / day</text>
+<text x="25" y="343" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="start">¹ Other repositories contributed to</text>
+<text x="935" y="343" font-size="12" font-family="Liberation Sans, sans-serif" fill="#d6c6ff" font-weight="600" text-anchor="end">Streaks, peak and average use GitHub contributions over 365 days</text>
 </g></svg>

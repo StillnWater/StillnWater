@@ -27,26 +27,27 @@ def render(name, stats):
     if closed < 0 or i < active:
         raise ValueError("Inconsistent search counts")
     rate = f'{m/p:.0%}' if p else '—'
-    cyan, pink, mint, gold = '#13dcec', '#d554ff', '#19dba7', '#ffba43'
-    white, muted, line = '#f3f7ff', '#a6b8ce', '#263446'
+    cyan, pink, mint, gold = '#83deff', '#ff83a6', '#74e8bd', '#ffc36e'
+    white, muted, line = '#fff0cc', '#d6c6ff', '#685597'
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" aria-labelledby="title desc">',
            f'<title id="title">{escape(name)}\'s GitHub Stats</title>',
            f'<desc id="desc">Public activity. {p} pull requests, {m} merged. Streaks, peak and average use the last 365 calendar days.</desc>',
-           '<defs><linearGradient id="ring" x2="1" y2="1"><stop stop-color="#00deff"/><stop offset="1" stop-color="#ce39ff"/></linearGradient></defs>',
+           '<defs><linearGradient id="ring" x2="1" y2="1"><stop stop-color="#ffc36e"/><stop offset="1" stop-color="#ff83a6"/></linearGradient></defs>',
            '<g font-family="Segoe UI, Liberation Sans, sans-serif">']
     add = out.append
 
     def rect(x, y, w, h, fill, r=0, stroke='none'):
-        add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill}" stroke="{stroke}"/>')
+        add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="0" fill="{fill}" stroke="{stroke}"/>')
 
     def label(x, y, value, size=12, color=muted, anchor='start', key=''):
+        family = "DejaVu Sans Mono, monospace" if size >= 16 else "Liberation Sans, sans-serif"
         attr = f' data-testid="{key}"' if key else ''
-        add(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="600" text-anchor="{anchor}"{attr}>{escape(str(value))}</text>')
+        add(f'<text x="{x}" y="{y}" font-size="{size}" font-family="{family}" fill="{color}" font-weight="600" text-anchor="{anchor}"{attr}>{escape(str(value))}</text>')
 
-    rect(1, 1, 958, 354, '#0a101a', 16, line)
-    add(f'<circle cx="29" cy="29" r="5" fill="{cyan}"/>')
-    label(44, 34, 'OVERVIEW  /  GITHUB', 16, white)
-    rect(741, 16, 194, 26, '#0b2527', 13, '#14504b')
+    rect(1, 1, 958, 354, '#130f2d', 16, line)
+    add('<path fill="#ff83a6" d="M20 24h3v-3h6v3h3v-3h6v3h3v6h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z"/>')
+    label(52, 34, 'GITHUB  /  OVERVIEW', 16, white)
+    rect(741, 16, 194, 26, '#251c4b', 13, '#74e8bd')
     label(838, 33, 'PUBLIC REPOSITORIES', 12, mint, 'middle')
     rect(24, 54, 912, 1, line)
     cards = [
@@ -57,15 +58,15 @@ def render(name, stats):
     values = dict(s, combined=s['reviews'] + i)
     for j, (title, key, note, color, icon) in enumerate(cards):
         x = 24 + 231*j
-        rect(x, 69, 219, 112, '#111a28', 12, line)
+        rect(x, 69, 219, 112, '#251c4b', 12, line)
         rect(x+10, 69, 199, 3, color, 1.5)
         label(x+15, 96, title)
         add(f'<path d="{icon}" transform="translate({x+186} 83)" stroke="{color}" stroke-width="1.7" fill="none" stroke-linecap="round"/>')
         label(x+15, 135, f'{values[key]:,}', 32, white, key=key)
-        label(x+15, 161, note, 13, '#c4d1e3')
+        label(x+15, 161, note, 13, '#dfdcff')
 
-    rect(24, 195, 450, 128, '#111a28', 12, line)
-    rect(486, 195, 450, 128, '#111a28', 12, line)
+    rect(24, 195, 450, 128, '#251c4b', 12, line)
+    rect(486, 195, 450, 128, '#251c4b', 12, line)
     for y, title, counts, colors in [
             (224, 'Pull requests', [(m, 'merged'), (o, 'open'), (closed, 'closed')], [pink, cyan, muted]),
             (281, 'Issues', [(i-active, 'closed'), (active, 'open')], [mint, cyan])]:
@@ -79,6 +80,8 @@ def render(name, stats):
                 w = 413*v/total
                 rect(x, y+12, w, 9, color, min(3, w/2))
                 x += w
+        for offset in range(14, 413, 14):
+            rect(42+offset, y+12, 2, 9, '#251c4b')
 
     add(f'<circle cx="549" cy="259" r="43" fill="none" stroke="{line}" stroke-width="8"/>')
     if m:
