@@ -9,6 +9,8 @@
 ## <img src="./assets/connect.svg" width="100%" alt="Connect with me" />
 
 <a href="https://www.linkedin.com/in/manas-bhasker-6a6b28395"><img src="https://skillicons.dev/icons?i=linkedin" width="45" height="45" alt="LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="mailto:bhaskermanas73@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="45" height="45" alt="Email Manas via Gmail" /></a>
 
 ## <img src="./assets/stack.svg" width="100%" alt="Inventory — tech stack" />
 
