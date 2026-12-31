@@ -11,7 +11,7 @@ I build and design whatever I can imagine. If an idea pops into my head, chances
 I use **Canva** and **Figma** for prototyping, branding and visual storytelling.  
 My engineering foundations are **C++** and **object-oriented programming**.
 
-[**▶ Connect with me on LinkedIn**](https://www.linkedin.com/in/manas-bhasker-6a6b28395)
+<a href="https://www.linkedin.com/in/manas-bhasker-6a6b28395"><img src="https://skillicons.dev/icons?i=linkedin" width="45" height="45" alt="LinkedIn" /></a>
 
 ## <img src="./assets/stack.svg" width="100%" alt="Inventory — tech stack" />
 
