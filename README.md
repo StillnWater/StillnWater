@@ -51,8 +51,6 @@
 
 <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="Isometric GitHub contributions at night" />
 
-<img src="./assets/rpg/scene.jpg" width="62%" alt="Mountain landscape following the time in India" />
-
 <img src="./assets/rpg/save.svg" width="100%" alt="Game saved — last public activity" />
 
 </div>
