@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Generate 3D contribution profile
         uses: yoshi389111/github-profile-3d-contrib@0.7.2
@@ -34,5 +36,6 @@ jobs:
             echo "No contribution image changes."
           else
             git commit -m "Update 3D contribution profile"
+            git pull --rebase origin main
             git push
           fi

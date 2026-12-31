@@ -32,7 +32,7 @@
 
 ## <img src="./assets/activity.svg" width="100%" alt="Activity map" />
 
-<img src="https://ghchart.rshah.org/9650dd/StillnWater" width="100%" alt="GitHub contribution activity" />
+<img src="./assets/rpg/analytics.svg" width="100%" alt="Merge milestones, public repository languages, weekly contributions, GitHub activity by hour in IST and contribution map" />
 
 ## <img src="./assets/city.svg" width="100%" alt="Contribution city" />
 

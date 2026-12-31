@@ -55,7 +55,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/rpg/player.svg assets/rpg/scene.jpg assets/pixel-stats.svg assets/pixel-streak.svg
+          git add assets/rpg/analytics.svg assets/rpg/player.svg assets/rpg/scene.jpg assets/pixel-stats.svg assets/pixel-streak.svg
           if git diff --cached --quiet; then
             echo "Statistics unchanged."
             exit 0

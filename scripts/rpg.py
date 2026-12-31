@@ -47,7 +47,64 @@ def profile(s):
     return panel('Player profile. One level per ten public merges, starting at level one.', 292, out)
 
 
-def update(s):
+def update(s, login, api):
     (ROOT/'player.svg').write_text(profile(s))
     scene = 'day' if 6 <= datetime.now(IST).hour < 18 else 'night'
     (ROOT/'scene.jpg').write_bytes((ROOT/(scene+'.jpg')).read_bytes())
+    repos = api(f"users/{login}/repos?per_page=100&type=owner", "--paginate", "--slurp")
+    events = api(f"users/{login}/events/public?per_page=100")
+    (ROOT/"analytics.svg").write_text(analytics(s, [r for page in repos for r in page], events))
+
+
+def analytics(s, repos, events):
+    from collections import Counter
+    n, days = s['merged'], s['days']
+    goals = [100, 250, 500, 1000]
+    if n >= 1000:
+        goals += [(n//500+1)*500]
+    target = next(g for g in goals if g > n)
+    out = [caption(480, 41, 'OPEN SOURCE MILESTONES', 23),
+           caption(480, 78, f'{n} MERGED / NEXT GOAL {target}', 16, GOLD)]
+    track = 844
+    out += [box(58, 133, track, 10, '#534786'),
+            box(58, 133, round(track*n/goals[-1]), 10, GOLD)]
+    for g in goals:
+        x = 58+round(track*g/goals[-1])
+        out += [box(x, 101, 4, 42, CREAM), box(x+4, 101, 22, 14, BLUE if g > n else GOLD),
+                caption(x, 172, str(g), 16)]
+    x = 58+round(track*n/goals[-1])
+    out.append(f'<path fill="#ff83a6" d="M{x-10} 127h20v20h-20z" stroke="#130f2d" stroke-width="3"/>')
+    out += [box(18, 194, 454, 208), box(488, 194, 454, 208),
+            caption(245, 228, 'PRIMARY LANGUAGES', 16, BLUE),
+            caption(715, 228, 'CONTRIBUTIONS', 16, PINK)]
+    langs = Counter(r['language'] for r in repos if not r['private'] and not r['fork'] and r.get('language'))
+    for k,(name, count) in enumerate(langs.most_common(4)):
+        y = 262+30*k
+        name = ''.join(c for c in name.upper() if c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 +.-')[:14]
+        out += [caption(36, y, name, 14, CREAM, 'start'), box(202, y-11, 189, 12, '#473579'),
+                box(202, y-11, round(189*count/sum(langs.values())), 12, [GOLD,BLUE,PINK,'#74e8bd'][k]),
+                caption(450, y, str(count), 14, CREAM, 'end')]
+    out.append(caption(245, 386, 'PUBLIC NON-FORK REPO COUNTS', 12))
+    totals = [sum(days[-7:]),sum(days[-14:-7])]
+    for k,label in enumerate(['LAST 7 DAYS', 'PRIOR 7 DAYS']):
+        y = 268+67*k
+        out += [caption(515,y,label,16,CREAM,'start'),caption(910,y,str(totals[k]),16,GOLD,'end'),
+                box(515,y+13,395,15,'#473579'),box(515,y+13,round(395*totals[k]/max(1,*totals)),15,[BLUE,PINK][k])]
+    hours = Counter()
+    for event in events:
+        dt = datetime.fromisoformat(event['created_at'].replace('Z','+00:00')).astimezone(IST)
+        hours[dt.weekday(),dt.hour] += 1
+    out.append(caption(480, 446, f'PUBLIC ACTIVITY / LAST {len(events)} EVENTS / IST',16))
+    palette = ['#302758','#614599','#995dd2','#ec729f','#ffce66']
+    for j,day in enumerate('MON TUE WED THU FRI SAT SUN'.split()):
+        out.append(caption(61,480+j*20,day,12))
+        for h in range(24):
+            out.append(box(98+h*35,467+j*20,31,16,palette[min(4,hours[j,h].bit_length())]))
+    for h in range(0,24,3):
+        out.append(caption(114+35*h,630,f'{h:02}H',12))
+    out.append(caption(480,679,'CONTRIBUTION MAP / 365 DAYS',16,BLUE))
+    for i,value in enumerate(days):
+        out.append(box(30+i//7*17,705+i%7*17,14,14,palette[min(4,value.bit_length())]))
+    out.append('<g transform="translate(30 705)" fill="#ffcf59"><animateTransform attributeName="transform" type="translate" values="30 705;898 705;898 807;30 807;30 705" dur="32s" repeatCount="indefinite"/>'
+               '<path d="M0 0h15v14H0zM-12 1h10v12h-10zM-22 3h8v8h-8z"/><path fill="#130f2d" d="M9 2h3v3H9zM9 9h3v3H9z"/></g>')
+    return panel('Merged PRs, repository languages, weekly contributions and public event hours in IST',850,out)
