@@ -78,8 +78,25 @@ def patch(source):
     result = TEXT.sub(replace, source)
     if count < 8 or count != expected:
         raise ValueError(f"Expected all rank glyphs to be patched, got {count}/{expected}")
+
     validate(result)
     return result, count
+
+
+def arrange(source):
+    """Center the nine 110px trophy tiles in two rows."""
+    tile = re.compile(r'<svg\s+x="\d+"\s+y="\d+"(?=\s+width="110"\s+height="110")')
+    if source.count('viewBox="0 0 880 220"') != 1 or len(tile.findall(source)) != 9:
+        return source
+    positions = iter([(110*i, 0) for i in range(5)] +
+                     [(55+110*i, 110) for i in range(4)])
+
+    def move(match):
+        x, y = next(positions)
+        return f'<svg x="{x}" y="{y}"'
+
+    return tile.sub(move, source.replace('width="880"', 'width="550"', 1)
+                    .replace('viewBox="0 0 880 220"', 'viewBox="0 0 550 220"', 1))
 
 
 def main():
@@ -92,6 +109,7 @@ def main():
     for old, new in palette.items():
         result = result.replace(old, new)
     result = result.replace('rx="4.5"', 'rx="0"')
+    result = arrange(result)
     validate(result)
     args.output.write_text(result, encoding="utf-8")
     print(f"Converted {count} rank glyphs; applied the pixel palette.")

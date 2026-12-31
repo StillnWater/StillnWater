@@ -1,15 +1,13 @@
 
     <svg
-      width="880"
+      width="550"
       height="220"
-      viewBox="0 0 880 220"
+      viewBox="0 0 550 220"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
       
-        <svg
-          x="0"
-          y="0"
+        <svg x="0" y="0"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -87,9 +85,7 @@
   
         </svg>
         
-        <svg
-          x="110"
-          y="0"
+        <svg x="110" y="0"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -197,9 +193,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
   
         </svg>
         
-        <svg
-          x="220"
-          y="0"
+        <svg x="220" y="0"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -316,9 +310,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
   
         </svg>
         
-        <svg
-          x="330"
-          y="0"
+        <svg x="330" y="0"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -426,9 +418,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
   
         </svg>
         
-        <svg
-          x="440"
-          y="0"
+        <svg x="440" y="0"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -506,9 +496,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
   
         </svg>
         
-        <svg
-          x="550"
-          y="0"
+        <svg x="55" y="110"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -586,9 +574,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
   
         </svg>
         
-        <svg
-          x="660"
-          y="0"
+        <svg x="165" y="110"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -666,9 +652,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
   
         </svg>
         
-        <svg
-          x="770"
-          y="0"
+        <svg x="275" y="110"
           width="110"
           height="110"
           viewBox="0 0 110 110"
@@ -746,9 +730,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
   
         </svg>
         
-        <svg
-          x="0"
-          y="110"
+        <svg x="385" y="110"
           width="110"
           height="110"
           viewBox="0 0 110 110"
