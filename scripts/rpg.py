@@ -54,6 +54,13 @@ def update(s, login, api):
     repos = api(f"users/{login}/repos?per_page=100&type=owner", "--paginate", "--slurp")
     events = api(f"users/{login}/events/public?per_page=100")
     (ROOT/"analytics.svg").write_text(analytics(s, [r for page in repos for r in page], events))
+    today = datetime.now(IST).date()
+    response = api('search/issues', '--method', 'GET', '-f',
+                   f'q=author:{login} is:pr is:merged is:public',
+                   '-f', 'sort=updated', '-f', 'order=desc', '-F', 'per_page=50')
+    if not response.get('incomplete_results', True):
+        (ROOT/'journal.svg').write_text(journal(events, response['items'], today))
+    (ROOT/'save.svg').write_text(footer(events, today))
 
 
 def analytics(s, repos, events):
@@ -108,3 +115,46 @@ def analytics(s, repos, events):
     out.append('<g transform="translate(30 705)" fill="#ffcf59"><animateTransform attributeName="transform" type="translate" values="30 705;898 705;898 807;30 807;30 705" dur="32s" repeatCount="indefinite"/>'
                '<path d="M0 0h15v14H0zM-12 1h10v12h-10zM-22 3h8v8h-8z"/><path fill="#130f2d" d="M9 2h3v3H9zM9 9h3v3H9z"/></g>')
     return panel('Merged PRs, repository languages, weekly contributions and public event hours in IST',850,out)
+
+
+def journal(events, items, today):
+    """Use public event timestamps, not inferred hours or private activity."""
+    out = [caption(250, 46, 'DAILY QUESTS / IST', 16, GOLD),
+           caption(716, 46, 'BOSS BATTLE', 16, PINK),
+           picture('dragon', 505, 63, 419, 137),
+           caption(716, 226, 'NEXT CHALLENGE / INTEGRATION TESTS', 12)]
+    times = [(datetime.fromisoformat(e['created_at'].replace('Z','+00:00')).astimezone(IST).date(), e) for e in events]
+    tasks = [('PushEvent','PUSH CODE'), ('PullRequestEvent','OPEN A PR'),
+             ('PullRequestReviewEvent','REVIEW A PR'), ('IssuesEvent','OPEN AN ISSUE')]
+    for j,(kind,label) in enumerate(tasks):
+        done = any(d == today and e['type']==kind and
+                   (kind not in ('PullRequestEvent','IssuesEvent') or e['payload'].get('action')=='opened')
+                   for d,e in times)
+        y = 70+j*40
+        out += [box(36,y,425,34),box(49,y+7,20,20,BLUE if done else '#67568a'),
+                caption(88,y+24,label,16,CREAM,'start')]
+        if done:
+            out.append(f'<path d="M52 {y+16}l5 5 10-11" stroke="#130f2d" stroke-width="4" fill="none"/>')
+    out += [caption(480,266,'BASED ON THE LAST 100 PUBLIC EVENTS',12,BLUE),
+            caption(480,316,'RECENT MERGES',23,GOLD)]
+    merged = sorted([it for it in items if it.get('pull_request',{}).get('merged_at')],
+                    key=lambda it: it['pull_request']['merged_at'], reverse=True)
+    for j,it in enumerate(merged[:3]):
+        y = 338+48*j
+        repo = it['html_url'].split('/')[3:5]
+        slug = '/'.join(repo).upper().replace('_','-')
+        slug = ''.join(c for c in slug if c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789./-')[:43]
+        stamp = datetime.fromisoformat(it['pull_request']['merged_at'].replace('Z','+00:00')).astimezone(IST)
+        out += [box(30,y,900,41),caption(48,y+27,slug,16,BLUE,'start'),
+                caption(691,y+27,'PR '+str(int(it['number'])),16),
+                caption(910,y+27,stamp.strftime('%d %b'),16,PINK,'end')]
+    return panel('Daily quests and recent public merges',499,out)
+
+
+def footer(events, today):
+    last = max((datetime.fromisoformat(e['created_at'].replace('Z','+00:00')).astimezone(IST).date()
+                for e in events), default=None)
+    stamp = 'TODAY' if last == today else last.strftime('%d %b %Y') if last else 'UNKNOWN'
+    return panel('Game saved',222,[picture('walk',10,10,455,202),
+                 caption(710,94,'GAME SAVED',23,GOLD),
+                 caption(710,142,'LAST PUBLIC EVENT / '+stamp,16,BLUE)])

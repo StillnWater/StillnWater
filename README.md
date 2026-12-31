@@ -20,11 +20,24 @@
 
 <img src="./assets/pixel-inventory.svg" width="100%" alt="Frontend: HTML, CSS, JavaScript. Backend: Node.js, Python, Flask. Data: NumPy, pandas, Matplotlib. Hosting: Netlify, Vercel. Tools: Git, GitHub, Linux, Figma, VS Code." />
 
+## <img src="./assets/featured.svg" width="100%" alt="Featured projects" />
+
+<img src="./assets/rpg/ai.jpg" width="48%" alt="PersonalAI — local AI assistant" />
+<a href="https://github.com/StillnWater/invoiceflow"><img src="./assets/rpg/invoice.jpg" width="48%" alt="InvoiceFlow — invoice management" /></a>
+
+<img src="./assets/building.svg" width="100%" alt="Currently building" />
+
+**PersonalAI** · Local-first assistant dashboard
+
 ## <img src="./assets/stats.svg" width="100%" alt="Player stats — GitHub overview" />
 
 <img src="./assets/pixel-stats.svg" width="100%" alt="Public GitHub stats, pull request and issue breakdown, merge rate and 365-day activity" />
 
 <img src="./assets/pixel-streak.svg" width="85%" alt="GitHub Contribution Streak" />
+
+## <img src="./assets/quests.svg" width="100%" alt="Quest log" />
+
+<a href="https://github.com/pulls?q=is%3Apr+author%3AStillnWater+is%3Amerged+is%3Apublic+sort%3Aupdated-desc"><img src="./assets/rpg/journal.svg" width="100%" alt="Daily public activity, integration test challenge and recent merged pull requests" /></a>
 
 ## <img src="./assets/trophy.svg" width="100%" alt="Trophy room" />
 
@@ -40,6 +53,6 @@
 
 <img src="./assets/rpg/scene.jpg" width="62%" alt="Mountain landscape following the time in India" />
 
-<img src="./assets/camp.svg" width="100%" alt="Thanks for visiting" />
+<img src="./assets/rpg/save.svg" width="100%" alt="Game saved — last public activity" />
 
 </div>
