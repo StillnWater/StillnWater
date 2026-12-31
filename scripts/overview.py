@@ -134,7 +134,7 @@ def render(name, stats):
         label(x, y, title)
         label(x, y+23, f"{value} day{'s' if value != 1 else ''}" if isinstance(value, int) else value, 18, color)
     label(25, 343, '¹ Other repositories contributed to')
-    label(935, 343, 'Streaks, peak and average use GitHub contributions over 365 days', 12, muted, 'end')
+    label(935, 343, 'Over 365 days', 12, muted, 'end')
     add('</g></svg>')
     svg = '\n'.join(out) + '\n'
     ET.fromstring(svg)
