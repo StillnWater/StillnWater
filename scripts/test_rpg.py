@@ -24,3 +24,27 @@ class RPGTests(unittest.TestCase):
         events = [dict(type='PushEvent',created_at='2026-12-31T18:31:00Z')]
         self.assertIn('TODAY',rpg.footer(events,date(2027,1,1)))
         ET.fromstring(rpg.journal(events,[],date(2027,1,1)))
+
+    def test_snake_eats_each_active_day_once(self):
+        for days in ([0]*365, [1]*365, [i % 5 for i in range(365)]):
+            seen = set()
+            length = 3
+            previous = (-1, 6)
+            for body in rpg.snake_frames(days):
+                x, y = body[-1]
+                self.assertEqual(abs(x-previous[0]) + abs(y-previous[1]), 1)
+                previous = (x, y)
+                seen.add(7*x+y)
+                length += bool(days[7*x+y])
+                self.assertEqual(len(body), length)
+                self.assertEqual(len(set(body)), length)
+            self.assertEqual(seen, set(range(365)))
+
+    def test_snake_animation_loop(self):
+        root = ET.fromstring(rpg.snake_map([1]*365, ['empty', 'food']))
+        self.assertEqual(len(root.findall('rect')), 365)
+        for anim in root.iter('animate'):
+            self.assertEqual(anim.get('values'), 'food;#ffbf40;empty')
+            self.assertEqual(anim.get('repeatCount'), 'indefinite')
+            start, enter, leave = map(float, anim.get('keyTimes').split(';'))
+            self.assertTrue(start == 0 < enter < leave < 1)

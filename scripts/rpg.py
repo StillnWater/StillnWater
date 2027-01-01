@@ -71,6 +71,58 @@ def update(s, login, api):
     (ROOT/'save.svg').write_text(footer(events, today))
 
 
+def snake_frames(days):
+    """Sweep the seven rows from the bottom, ending on the newest day."""
+    from collections import deque
+    body = deque([(-3, 6), (-2, 6), (-1, 6)])
+    route = [(x, y) for y in range(6, -1, -1)
+             for x in (range(52) if y % 2 == 0 else reversed(range(52)))]
+    route.append((52, 0))
+    for x, y in route:
+        if not days[x*7+y]:
+            body.popleft()
+        body.append((x, y))
+        yield tuple(body)
+
+
+def snake_map(days, palette):
+    # Each square has one continuous visit. Record its entry and exit so
+    # the SVG needs only one short animation per cell, regardless of length.
+    frames = list(snake_frames(days))
+    visits, heads, angles = {}, [], []
+    previous = (-1, 6)
+    for tick, body in enumerate(frames, 1):
+        for cell in body:
+            visits.setdefault(cell, [tick, tick])[1] = tick
+        x, y = body[-1]
+        heads.append(f'{37+17*x} {712+17*y}')
+        angles.append('-90' if y != previous[1] else '180' if x < previous[0] else '0')
+        previous = x, y
+    # Hold the completed board briefly, clear the tail, then restart.
+    hold, pause = 10, 12
+    total = len(frames) + hold + pause
+    end = len(frames) + hold + 1
+    timing = f'dur="{total*0.09:.2f}s" calcMode="discrete" repeatCount="indefinite"'
+    out = ['<g id="contribution-snake">']
+    for (x, y), (start, last) in visits.items():
+        if x < 0:
+            continue
+        base = palette[min(4, days[x*7+y].bit_length())]
+        stop = end if last == len(frames) else last + 1
+        empty = palette[0]
+        out.append(f'<rect x="{30+17*x}" y="{705+17*y}" width="14" height="14" fill="{base}">'
+                   f'<animate attributeName="fill" {timing} keyTimes="0;{start/total:.7f};{stop/total:.7f}" '
+                   f'values="{base};#ffbf40;{empty}"/></rect>')
+    heads = ['20 814'] + heads + [heads[-1]]*hold + ['-50 -50']*pause
+    angles = ['0'] + angles + [angles[-1]]*(hold+pause)
+    out.append(f'<g transform="translate(20 814)"><animateTransform attributeName="transform" type="translate" {timing} values="{";".join(heads)}"/>'
+               f'<g><animateTransform attributeName="transform" type="rotate" {timing} values="{";".join(angles)}"/>'
+               '<path fill="#fff082" d="M-8 -8h14v2h2v12h-2v2h-14Z"/>'
+               '<path fill="#251c4b" d="M1 -6h4v4H1zM1 2h4v4H1z"/>'
+               '<path fill="#ff719f" d="M8 -1h4v-2h2v3h-2v2H8Z"/></g></g></g>')
+    return ''.join(out)
+
+
 def analytics(s, repos, events):
     from collections import Counter
     n, days = s['merged'], s['days']
@@ -118,10 +170,7 @@ def analytics(s, repos, events):
     for h in range(0,24,3):
         out.append(caption(114+35*h,630,f'{h:02}H',12))
     out.append(caption(480,679,'CONTRIBUTION MAP / 365 DAYS',16,BLUE))
-    for i,value in enumerate(days):
-        out.append(box(30+i//7*17,705+i%7*17,14,14,palette[min(4,value.bit_length())]))
-    out.append('<g transform="translate(30 705)" fill="#ffcf59"><animateTransform attributeName="transform" type="translate" values="30 705;898 705;898 807;30 807;30 705" dur="32s" repeatCount="indefinite"/>'
-               '<path d="M0 0h15v14H0zM-12 1h10v12h-10zM-22 3h8v8h-8z"/><path fill="#130f2d" d="M9 2h3v3H9zM9 9h3v3H9z"/></g>')
+    out.append(snake_map(days, palette))
     return panel('Merged PRs, repository languages, weekly contributions and public event hours in IST',850,out)
 
 
